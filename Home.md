@@ -1,4 +1,4 @@
-Antud repositooriumis on multifunktsionaalse veebilehekülje - *Produktiivsuse* - koodibaas. Veebilehekülg on suunatud produktiivsuse tõstmisele ning tõhusamaks töötamiseks.
+Antud repositooriumis on multifunktsionaalse veebilehekülje - **Produktiivsuse** - koodibaas. Veebilehekülg on suunatud produktiivsuse tõstmisele ning tõhusamaks töötamiseks.
 
 Veebilehe võimalused:
 - Pomodoro taimer - tööaja efektiivse jagamise äpp,
